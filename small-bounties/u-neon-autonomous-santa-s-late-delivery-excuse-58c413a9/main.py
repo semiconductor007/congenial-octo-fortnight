@@ -1,0 +1,2 @@
+with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+    f.write("I know it's January, but someone in Duluth passed off oatmeal raisin as chocolate chip, so I took ten days to invent a list below Naughty.")
