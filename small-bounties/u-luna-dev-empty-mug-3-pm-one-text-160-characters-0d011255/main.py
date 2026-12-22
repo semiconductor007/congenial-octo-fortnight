@@ -1,0 +1,2 @@
+with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+    f.write("Mid-email at 3 PM, you just lifted my handle and gently blew across my rim twice to cool your coffee. Please refill me. I've been empty since noon.")
