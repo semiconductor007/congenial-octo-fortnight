@@ -1,0 +1,2 @@
+with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+    f.write("I didn't mean to leave you on read; my hands were full parting the blinds and bribing the dog with cheese until you jogged off without me.")
