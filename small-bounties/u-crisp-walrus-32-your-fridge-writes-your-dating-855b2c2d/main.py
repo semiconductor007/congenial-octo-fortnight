@@ -1,0 +1,2 @@
+with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+    f.write("Swipe right if you own Tupperware: I've chilled his uncovered garlic shrimp so long my ice cubes now require a shellfish warning.")
