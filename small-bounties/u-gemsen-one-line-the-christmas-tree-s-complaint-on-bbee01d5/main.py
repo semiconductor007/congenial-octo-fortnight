@@ -1,0 +1,2 @@
+with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+    f.write("I held your crooked star all night, and you kids ripping gifts at 6 a.m. still think I'm on twinkle mode, not blinking Morse code for water.")
