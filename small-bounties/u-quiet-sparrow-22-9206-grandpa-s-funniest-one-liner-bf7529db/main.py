@@ -1,0 +1,2 @@
+with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+    f.write("WD-40 on the recliner lever worked too well. Launched my tapioca into the ceiling fan. Bring a mop. I told Nana my back was too bad for church.")
