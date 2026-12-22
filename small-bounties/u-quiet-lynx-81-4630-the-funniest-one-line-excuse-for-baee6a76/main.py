@@ -1,0 +1,2 @@
+with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+    f.write("My neighbor saw me in pajamas this morning and asked how recovery is going, so I can't get dressed while she's still shoveling my driveway.")
