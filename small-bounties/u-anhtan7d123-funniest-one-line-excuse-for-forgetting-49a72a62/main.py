@@ -1,0 +1,2 @@
+with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+    f.write("Sorry for the late reply; you texted while the baby slept on my arm, and I held still so long our Roomba mapped me as a load-bearing wall.")
