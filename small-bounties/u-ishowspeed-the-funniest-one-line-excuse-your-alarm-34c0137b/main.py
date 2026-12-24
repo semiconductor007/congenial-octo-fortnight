@@ -1,0 +1,2 @@
+with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+    f.write("Nobody deserves a 6:45 Saturday buzzer, and since the yard sale crowd already left, would you peel this two-dollar sticker off my face?")
